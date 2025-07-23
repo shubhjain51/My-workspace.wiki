@@ -13,22 +13,19 @@
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/microservices-architecture.svg)
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/aks-microservices-advanced-production-deployment.svg)
 
-# 4- Hybrid Cloud
-![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/hybrid%20Network.png)
-
-# 5- Service Mesh Architecture
+# 4- Service Mesh Architecture
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/istio-security-architecture.png)
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/istio-service-mesh.png)
 
-# 6- Front Door and CDN for regional traffic
+# 5- Front Door and CDN for regional traffic
 Azure Front Door as a super-smart traffic cop for your web apps. It sits at the edge of Microsoft’s global network and decides the fastest, safest route for users to reach your application—no matter where they are in the world.If you're deploying apps in multiple regions or want to improve performance and security for global users, Azure Front Door is your go-to service.
 
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/front-door%20and%20CDN%20overview.png)
 
-# 7- Secure Web Apps On AKS
+# 6- Secure Web Apps On AKS
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/fully-managed-secure-apps.svg)
 
-# 8- Hybrid Cloud (On-premise to Azure) Secure Hybrid Networking
+# 7- Hybrid Cloud (On-premise to Azure) Secure Hybrid Networking
 ## Using VPN Gateway
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/hybrid%20Network.png)
 
