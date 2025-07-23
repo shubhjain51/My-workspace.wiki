@@ -4,8 +4,10 @@
 # 2- AKS Multi Region for High Availability and Disaster Recovery
 
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/aks-azure-traffic-manager.png)
-![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/aks-multi-cluster%20active%20active%20configuration.svg)
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/high-availability-multi-region-web-v-10.png)
+
+## Active-Active Configuration
+![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/aks-multi-cluster%20active%20active%20configuration.svg) 
 
 # 3- AKS Microservices Architecture
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/microservices-architecture.svg)
