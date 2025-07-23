@@ -33,4 +33,7 @@ Azure Front Door as a super-smart traffic cop for your web apps. It sits at the 
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/express-route.png)
 ![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/express-route.png)
 
+# 8- Prometheus Architecture
+![](https://github.com/shubhjain51/My-workspace/blob/main/wiki_images/architecture.svg)
+
  
